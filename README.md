@@ -1,5 +1,5 @@
 # Siber-Guvenlik-Notlarim
-# 🛡️ Siber Güvenlik Eğitim ve Lab Notlarım
+# Siber Güvenlik Eğitim ve Lab Notlarım
 
 Bu depo, siber güvenlik öğrenme sürecimde sanal ortamlarda çözdüğüm senaryoları, ağ analizlerini ve zafiyet kapatma (remediation) adımlarını belgelediğim kişisel teknik kütüphanemdir.
 
@@ -11,13 +11,18 @@ Bu depo, siber güvenlik öğrenme sürecimde sanal ortamlarda çözdüğüm sen
 * [NFS (Network File System) Yanlış Yapılandırma Analizi](./01-Ag-Guvenligi/NFS-Zafiyeti-Analizi.md) - *Açık paylaşımların tespiti, yerel sisteme bağlanması (mount) ve kapatma yöntemleri.*
 * [VNC (Virtual Network Computing) Uzak Masaüstü Analizi](./01-Ag-Guvenligi/VNC-Zafiyeti-Analizi.md) - *Açık VNC portlarının tespiti, Remmina ile uzak masaüstü erişimi ve log analizi.*
 
+####  02 - Veritabanı Güvenliği
+* [MySQL (Query Gate) Yetkisiz Erişim ve SQL Analizi](./02-Veritabani-Guvenligi/MySQL-Zafiyeti-Analizi.md) - *Açık 3306 portunun tespiti, parolasız root erişimi, tablo sorgulama ve kapatma yöntemleri.*
+
+
 ---
 
-### 🛠️ Kullanılan Araçlar
-* `Nmap` (Port ve servis keşfi)
-* `Showmount` (NFS paylaşım listeleme)
-* 'Remmina:' VNC uzak masaüstü istemcisi
-* `Linux Terminal` (Dosya sistemi ve ağ işlemleri)
+### Kullanılan Araçlar ve Teknolojiler
+* **Nmap:** Ağ keşfi, açık port ve servis tespiti
+* **Showmount:** NFS paylaşım dizinlerini listeleme
+* **Remmina:** VNC uzak masaüstü istemcisi
+* **MySQL Client:** Uzak veritabanı sunucularına bağlanma ve SQL sorguları ile veri analizi
+* **Linux Terminal:** Dosya sistemi yönetimi ve log inceleme (`grep`, `ss`, `cat`)
 
 
 
