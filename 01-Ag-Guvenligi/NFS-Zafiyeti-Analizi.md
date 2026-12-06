@@ -15,8 +15,8 @@ showmount -e <Hedef_Ip>  <br>
 
 3)Paylaşılan dizinin yerel makineye bağlanması:<br>
 mkdir /tmp/aktarim  <br>
-  Ardından uzaktaki klasörü kendi klasörüne bağla:  <br>
-sudo mount -t nfs <Hedef_Ip>:/paylasilan_dizin /tmp/aktarim <br>
+ Daha sonra uzaktaki dizini kendi klasörüne bağla:  <br>
+sudo mount -t nfs <Hedef_Ip>:/paylasilan_dizin  /tmp/aktarim <br>
 
 4) Bağladığın dizindeki dosyaları incele, bilgileri bul: <br>
    Klasöre git: <br>
@@ -30,3 +30,10 @@ cat dosya_adi.txt <br>
 
 
    !! Başında "." bulunan dosyalar sistem dosyalarıdır.
+
+Çözüm Önerisi (Zafiyet Nasıl Kapatılır?): <br>
+Bu açığı kapatmak için sistem yöneticisi sunucudaki /etc/exports ayar dosyasını düzenlemelidir. <br>
+1- Herkese erişim izni veren yıldız (*) işaretini kaldırıp yerine sadece güvenilir IP adreslerini yazmalıyız. <br>
+2- Sistemin en kritik klasörlerini (/root gibi) kesinlikle ağ paylaşımına açmamalıyız. <br>
+3- Sadece dosya okunması gerekiyorsa paylaşımı "ro" (Read-Only / Salt Okunur) olarak ayarlamalıyız. <br>
+4- Güvenlik duvarı (Firewall) üzerinden 111 ve 2049 numaralı portları dış dünyaya kapatıp sadece kendi yerel ağımıza açık bırakmalıyız.
