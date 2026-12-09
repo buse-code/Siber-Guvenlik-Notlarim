@@ -15,7 +15,7 @@ Burp Suite **Proxy -> HTTP history** sekmesinde hedef web uygulamasına ait herh
 * Sağ taraftaki **Response** panelinde sunucunun isteği `200 OK` koduyla kabul ettiği ve yanıt gövdesinin en altında gizli doğrulama mesajını döndürdüğü tespit edildi.
 
 <img width="1840" height="876" alt="Ekran görüntüsü 2026-12-09 192659" src="https://github.com/user-attachments/assets/97a89b3f-50e0-48b3-9aa7-754a29f6487d" />
-<img width="1840" height="876" alt="Ekran görüntüsü 2026-12-09 192659" src="https://github.com/user-attachments/assets/4b1124da-9e94-4aef-8658-9dc5733e1702" />
+<img width="1280" height="617" alt="image" src="https://github.com/user-attachments/assets/9208f839-10a0-4b8e-a081-6bb90792ee89" />
 
 
 Çözüm Önerisi (Zafiyet Nasıl Kapatılır?):
