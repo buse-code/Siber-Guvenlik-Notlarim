@@ -13,6 +13,11 @@ Bu depo, siber güvenlik öğrenme sürecimde sanal ortamlarda çözdüğüm sen
 
 ####  02 - Veritabanı Güvenliği
 * [MySQL (Query Gate) Yetkisiz Erişim ve SQL Analizi](./02-Veritabani-Guvenligi/MySQL-Zafiyeti-Analizi.md) - *Açık 3306 portunun tespiti, parolasız root erişimi, tablo sorgulama ve kapatma yöntemleri.*
+ #### 03 - Web Uygulama Güvenliği
+* [Burp Suite Intruder ile Sözlük Saldırısı (Brute Force)](./03-Web-Uygulama-Guvenligi/Burp-Suite-Intruder-Brute-Force.md) - *Giriş formunda hız sınırlaması eksikliğinin tespiti, SecLists kullanımı ve zafiyet kapatma adımları.*
+* * [Burp Suite Repeater ile HTTP Metod Manipülasyonu](./03-Web-Uygulama-Guvenligi/Burp-Suite-Repeater-HTTP-Metod-Analizi.md) - *Özel HTTP metodlarının (PATCH) sunucu üzerindeki etkisinin analizi ve yetkisiz isteklerin engellenmesi.*
+
+
 
 
 ---
@@ -23,6 +28,8 @@ Bu depo, siber güvenlik öğrenme sürecimde sanal ortamlarda çözdüğüm sen
 * **Remmina:** VNC uzak masaüstü istemcisi
 * **MySQL Client:** Uzak veritabanı sunucularına bağlanma ve SQL sorguları ile veri analizi
 * **Linux Terminal:** Dosya sistemi yönetimi ve log inceleme (`grep`, `ss`, `cat`)
+* * **Burp Suite:** Web uygulama trafiğini yakalama (Proxy), otomatik parola denemesi (Intruder) ve özel HTTP istekleri gönderme (Repeater).
+
 
 
 
