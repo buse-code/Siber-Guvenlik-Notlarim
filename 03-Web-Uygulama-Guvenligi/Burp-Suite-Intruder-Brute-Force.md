@@ -18,7 +18,10 @@ Burp Suite tarayıcısı üzerinden `admin` kullanıcı adı ve rastgele bir par
 * Sonuç tablosunda `Status Code` (302 yönlendirmesi) ve `Length` (yanıt boyutu) sütunları incelendi.
 * Diğer hatalı denemelerden farklı yanıt uzunluğuna sahip olan ve panele yönlendirme (`Location`) yapan tek satırdaki parola `admin` hesabının doğru parolası olarak doğrulandı.
 
-<img width="1852" height="953" alt="Ekran görüntüsü 2026-12-09 191311" src="https://github.com/user-attachments/assets/09e59430-3219-40fa-a947-11d871f9890e" /><img width="1842" height="963" alt="Ekran görüntüsü 2026-12-09 191908" src="https://github.com/user-attachments/assets/c4bf7608-bdcd-41f4-9fdb-bf4025f096aa" />
+<img width="1852" height="953" alt="Ekran görüntüsü 2026-12-09 191311" src="https://github.com/user-attachments/assets/09e59430-3219-40fa-a947-11d871f9890e" />
+<img width="1842" height="963" alt="Ekran görüntüsü 2026-12-09 191908" src="https://github.com/user-attachments/assets/c4bf7608-bdcd-41f4-9fdb-bf4025f096aa" />
+<img width="1845" height="970" alt="image" src="https://github.com/user-attachments/assets/c2b5694e-1f03-4d5e-a93c-5836a5a0612c" />
+
 
 
 
