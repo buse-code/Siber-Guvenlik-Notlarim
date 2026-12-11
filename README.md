@@ -16,7 +16,7 @@ Bu depo, siber güvenlik öğrenme sürecimde sanal ortamlarda çözdüğüm sen
  #### 03 - Web Uygulama Güvenliği
 * [Burp Suite Intruder ile Sözlük Saldırısı (Brute Force)](./03-Web-Uygulama-Guvenligi/Burp-Suite-Intruder-Brute-Force.md) - *Giriş formunda hız sınırlaması eksikliğinin tespiti, SecLists kullanımı ve zafiyet kapatma adımları.*
 * * [Burp Suite Repeater ile HTTP Metod Manipülasyonu](./03-Web-Uygulama-Guvenligi/Burp-Suite-Repeater-HTTP-Metod-Analizi.md) - *Özel HTTP metodlarının (PATCH) sunucu üzerindeki etkisinin analizi ve yetkisiz isteklerin engellenmesi.**
- **[Dizin Tarama ve Parametre Fuzzing (FFUF)](./03-Web-Uygulama-Guvenligi/Dizin-Tarama-ve-FFUF-Fuzzing.md)** - *Web sunucularında gizli dizin, dosya uzantısı (.html) ve sayısal parametre keşfi ile yanıt boyutu filtreleme (-fs) yöntemleri.*
+* *[Dizin Tarama ve Parametre Fuzzing (FFUF)](./03-Web-Uygulama-Guvenligi/Dizin-Tarama-ve-FFUF-Fuzzing.md)** - *Web sunucularında gizli dizin, dosya uzantısı (.html) ve sayısal parametre keşfi ile yanıt boyutu filtreleme (-fs) yöntemleri.*
 
 
 
@@ -29,8 +29,8 @@ Bu depo, siber güvenlik öğrenme sürecimde sanal ortamlarda çözdüğüm sen
 * **Remmina:** VNC uzak masaüstü istemcisi
 * **MySQL Client:** Uzak veritabanı sunucularına bağlanma ve SQL sorguları ile veri analizi
 * **Linux Terminal:** Dosya sistemi yönetimi ve log inceleme (`grep`, `ss`, `cat`)
-* * **Burp Suite:** Web uygulama trafiğini yakalama (Proxy), otomatik parola denemesi (Intruder) ve özel HTTP istekleri gönderme (Repeater).
-* * **FFUF & cURL:** *Web dizinlerini ve parametrelerini kelime listeleriyle (SecLists) tarama ve manuel HTTP istekleri ile dosya inceleme.*
+* **Burp Suite:** Web uygulama trafiğini yakalama (Proxy), otomatik parola denemesi (Intruder) ve özel HTTP istekleri gönderme (Repeater).
+* **FFUF & cURL:** *Web dizinlerini ve parametrelerini kelime listeleriyle (SecLists) tarama ve manuel HTTP istekleri ile dosya inceleme.*
 
 
 
